@@ -10,7 +10,7 @@ VoiceBoard supports mixed Mandarin and English dictation, spoken edits and trans
 
 ### Install and update
 
-Open **Settings → About VoiceBoard → Check for updates**. VoiceBoard checks the version on GitHub only when you tap. No GitHub sign-in is required.
+Open **Settings → About VoiceBoard → Check for updates**. VoiceBoard checks the version on GitHub only when you tap. From 0.74, tap **Download update → Install** and confirm in Android. If prompted, allow installs from VoiceBoard. No GitHub sign-in is required. For first installs or upgrades from 0.73 and earlier, follow the steps below.
 
 1. On your phone, open **Download latest APK** above.
 2. Expand **Assets** and install the file ending in `.apk`. Android 8.0 or later is required.
@@ -36,7 +36,7 @@ VoiceBoard 支持中英文混合听写、语音编辑和翻译。英文键盘和
 
 ### 安装与更新
 
-打开 **设置 → About VoiceBoard → Check for updates（检查更新）**。应用仅在点击时向 GitHub 查询版本号。下载无需登录 GitHub。
+打开 **设置 → About VoiceBoard → Check for updates（检查更新）**。应用仅在点击时向 GitHub 查询版本号。从 0.74 起，点击「下载更新 → 安装」，按 Android 提示确认。如有提示，请允许 VoiceBoard 安装应用。下载无需登录 GitHub。首次安装或从 0.73 及更早版本升级，请按以下步骤操作。
 
 1. 用手机打开上方的「下载最新版」。
 2. 展开 **Assets**，下载以 `.apk` 结尾的文件，点击安装。需要 Android 8.0 或更高版本。
