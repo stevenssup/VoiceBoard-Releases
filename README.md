@@ -2,7 +2,7 @@
 
 **Android voice keyboard · 安卓语音键盘**
 
-[Download latest APK / 下载最新版](https://github.com/stevenxusteven-tech/VoiceBoard-Releases/releases/latest)　·　[All releases / 历史版本](https://github.com/stevenxusteven-tech/VoiceBoard-Releases/releases)
+[Download latest APK / 下载最新版](https://github.com/stevenssup/VoiceBoard-Releases/releases/latest)　·　[All releases / 历史版本](https://github.com/stevenssup/VoiceBoard-Releases/releases)
 
 ## English
 
