@@ -10,7 +10,7 @@ VoiceBoard supports mixed Mandarin and English dictation, spoken edits and trans
 
 ### Install and update
 
-Open **Settings → About VoiceBoard → Check for updates**. VoiceBoard checks the version on GitHub only when you tap. From 0.74, tap **Download update → Install** and confirm in Android. If prompted, allow installs from VoiceBoard. No GitHub sign-in is required. For first installs or upgrades from 0.73 and earlier, follow the steps below.
+Open **Settings → About VoiceBoard → Check for updates → Download & install**. From 0.76, VoiceBoard verifies the APK and opens the Android installer directly. Confirm the update and allow installs from VoiceBoard if prompted. For first installs or if your previous version opens a website, follow the steps below.
 
 1. On your phone, open **Download latest APK** above.
 2. Expand **Assets** and install the file ending in `.apk`. Android 8.0 or later is required.
@@ -26,6 +26,8 @@ Open **Settings → About VoiceBoard → Check for updates**. VoiceBoard checks 
 | Translation | Open **Translate** in the tools menu for automatic Chinese–English translation or choose a target language. |
 | Keyboards | Add layouts under **Languages → Add keyboard**. Tap the globe to cycle through layouts or hold the spacebar to switch input methods. |
 
+The microphone animation shows the active mode. Smart commands show the detected action after you submit the recording.
+
 **Privacy**　Keys are encrypted on your device. Submitting a recording sends audio to your selected provider. Editing, translation and polishing may send relevant text to a separate model. Provider charges may apply.
 
 ---
@@ -36,7 +38,7 @@ VoiceBoard 支持中英文混合听写、语音编辑和翻译。英文键盘和
 
 ### 安装与更新
 
-打开 **设置 → About VoiceBoard → Check for updates（检查更新）**。应用仅在点击时向 GitHub 查询版本号。从 0.74 起，点击「下载更新 → 安装」，按 Android 提示确认。如有提示，请允许 VoiceBoard 安装应用。下载无需登录 GitHub。首次安装或从 0.73 及更早版本升级，请按以下步骤操作。
+进入 **设置 → About VoiceBoard → 检查更新 → 下载并安装**。从 0.76 起，VoiceBoard 校验安装包后会直接打开系统安装界面。按提示确认更新，首次使用时可能需要允许 VoiceBoard 安装应用。首次安装或旧版仍跳转网页时，请按以下步骤操作。
 
 1. 用手机打开上方的「下载最新版」。
 2. 展开 **Assets**，下载以 `.apk` 结尾的文件，点击安装。需要 Android 8.0 或更高版本。
@@ -51,5 +53,7 @@ VoiceBoard 支持中英文混合听写、语音编辑和翻译。英文键盘和
 | 编辑 | 选中文字，点麦克风说出修改要求。开启智能指令后，兼容模型也能处理上一段听写。 |
 | 翻译 | 从工具菜单打开 **Translate**，选择中英自动互译或指定目标语言。 |
 | 键盘 | 在 **Languages → Add keyboard** 添加布局。点地球键切换语言，长按空格切换系统输入法。 |
+
+麦克风动画显示当前模式。智能指令在提交录音、收到结果后显示识别出的操作。
 
 **隐私**　密钥加密保存在本机。提交录音会将音频发送给所选服务。编辑、翻译和润色可能将相关文字发送给另选的模型。模型服务可能收费。
