@@ -1,20 +1,24 @@
-# VoiceBoard
+# [Just Say It](https://github.com/stevenssup/JustSayIt)
+
+Formerly VoiceBoard. Older apps use the original APK filename for in-app updates.
+
+原名 VoiceBoard。为兼容旧版应用内更新，此仓库沿用原安装包文件名。
 
 **Android voice keyboard · 安卓语音键盘**
 
-[Download latest APK / 下载最新版](https://github.com/stevenssup/VoiceBoard-Releases/releases/latest)　·　[All releases / 历史版本](https://github.com/stevenssup/VoiceBoard-Releases/releases)
+[Download latest APK / 下载最新版](https://github.com/stevenssup/JustSayIt/releases/latest)　·　[All releases / 历史版本](https://github.com/stevenssup/VoiceBoard-Releases/releases)
 
 ## English
 
-VoiceBoard supports mixed Mandarin and English dictation, spoken edits and translation. English typing and Chinese Pinyin work offline. Voice features require your own provider key.
+Just Say It supports mixed Mandarin and English dictation, spoken edits and translation. English typing and Chinese Pinyin work offline. Voice features require your own provider key.
 
 ### Install and update
 
-Open **Settings → Check for updates → Download & install**. In versions 0.76–0.81, look under **About VoiceBoard**. Use **Settings → About → GitHub** for release notes and manual downloads. VoiceBoard verifies the APK and opens the Android installer directly. Confirm the update and allow installs from VoiceBoard if prompted. For first installs or if your previous version opens a website, follow the steps below.
+Open **Settings → Check for updates → Download & install**. In versions 0.76–0.81, look under **About VoiceBoard**. Use **Settings → About → GitHub** for release notes and manual downloads. Just Say It verifies the APK and opens the Android installer directly. Confirm the update and allow installs from Just Say It if prompted. For first installs or if your previous version opens a website, follow the steps below.
 
 1. On your phone, open **Download latest APK** above.
 2. Expand **Assets** and install the file ending in `.apk`. Android 8.0 or later is required.
-3. On first use, enable and select VoiceBoard in Android keyboard settings. Install updates over a previous version with the same signature to keep your settings and keys.
+3. On first use, enable and select Just Say It in Android keyboard settings. Install updates over a previous version with the same signature to keep your settings and keys.
 
 ### Getting started
 
@@ -34,15 +38,15 @@ The microphone animation shows the active mode. Smart commands show the detected
 
 ## 中文
 
-VoiceBoard 支持中英文混合听写、语音编辑和翻译。英文键盘和中文拼音可离线使用。语音功能需要配置自己的模型服务密钥。
+Just Say It 支持中英文混合听写、语音编辑和翻译。英文键盘和中文拼音可离线使用。语音功能需要配置自己的模型服务密钥。
 
 ### 安装与更新
 
-进入 **设置 → 检查更新 → 下载并安装**。0.76–0.81 版的更新入口在 About VoiceBoard 里。也可以从 **设置 → About → GitHub** 查看发布说明和手动下载安装包。VoiceBoard 校验安装包后会直接打开系统安装界面。按提示确认更新，首次使用时可能需要允许 VoiceBoard 安装应用。首次安装或旧版仍跳转网页时，请按以下步骤操作。
+进入 **设置 → 检查更新 → 下载并安装**。0.76–0.81 版的更新入口在 About VoiceBoard 里。也可以从 **设置 → About → GitHub** 查看发布说明和手动下载安装包。Just Say It 校验安装包后会直接打开系统安装界面。按提示确认更新，首次使用时可能需要允许 Just Say It 安装应用。首次安装或旧版仍跳转网页时，请按以下步骤操作。
 
 1. 用手机打开上方的「下载最新版」。
 2. 展开 **Assets**，下载以 `.apk` 结尾的文件，点击安装。需要 Android 8.0 或更高版本。
-3. 首次安装后，在系统的输入法设置中启用并选择 VoiceBoard。已有同签名版本可直接覆盖安装，保留设置和密钥。
+3. 首次安装后，在系统的输入法设置中启用并选择 Just Say It。已有同签名版本可直接覆盖安装，保留设置和密钥。
 
 ### 开始使用
 
