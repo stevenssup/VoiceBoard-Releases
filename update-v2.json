@@ -1,1 +1,1 @@
-{"version": "176125117", "label": "1.50", "versionName": "18.8.4.1022711984-release-arm64-v8a", "tag": "v1.50", "asset": "VoiceBoard-1.50.apk", "minSdk": 29, "abi": "arm64-v8a", "size": 160754081, "digest": "sha256:b46998b80e194d7337393206a7dbefd83a1fef2d42eda94315d879f938da0985"}
+{"version": "176125118", "label": "1.51", "versionName": "18.8.4.1022711984-release-arm64-v8a", "tag": "v1.51", "asset": "VoiceBoard-1.51.apk", "minSdk": 29, "abi": "arm64-v8a", "size": 160754081, "digest": "sha256:c020efaf6b527572e23af8d963032a071b580079052344b0ec6644098731376b"}
